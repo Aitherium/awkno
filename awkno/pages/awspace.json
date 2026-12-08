@@ -1,0 +1,14 @@
+{
+  "adopt": "Run awspace init && awspace build on any repo with a README.md.",
+  "category": "brick",
+  "description": "Kind: tool\n\nProblem\nSetting up a Space or Organization Card should take one README.md and one push, without handing hosting or identity to a third-party platform.\n\nInstall\npip install awspace\n\nCommands\n  awspace\n\nQuick start\n  # 1. Scaffold a Space (preserves an existing README.md if present)\n  awspace init my-space --template readme --name \"Aitherium\" --tagline \"An operating system for agents.\"\n  \n  # 2. Build the static site + space.json offline\n  awspace build my-space\n  \n  # 3. Preview locally with CORS headers\n  awspace preview my-space --port 8765\n  \n  # 4. Enable GitHub Pages (workflow mode) and register with AitherSpaces\n  awspace publish my-space --repo Aitherium/README --register\n\nDocs\nhttps://aitherium.github.io/awspace/",
+  "see_also": [
+    "awgit",
+    "awseal",
+    "awshare",
+    "awtunnel"
+  ],
+  "status": "public",
+  "synopsis": "Turn any README.md or Space template into a GitHub Pages site and AitherSpaces org/profile card.",
+  "topic": "awspace"
+}

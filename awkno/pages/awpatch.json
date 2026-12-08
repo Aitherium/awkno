@@ -1,0 +1,15 @@
+{
+  "adopt": "Verify one signed security-patch bundle with `awpatch verify` and confirm any 1-byte tamper fails closed before deploying.",
+  "category": "brick",
+  "description": "Kind: tool\n\nProblem\nShipping automated security patches without Ed25519 signature checks, live RED->PATCH->GREEN proof verification, prod approval gates, and atomic rollback turns autonomous remediation into an unverified remote-mutation hazard.\n\nInstall\nnot on PyPI yet (pending publish); builds in-tree (`pip install -e AitherOS/packages/awpatch`, tool pack `packs/awpatch`)\n\nCommands\n  awpatch\n\nQuick start\n  awpatch verify --url http://127.0.0.1:8240/agents/microsec-soc-sweep/patches/signed\n  awpatch status\n  awpatch apply --mode audit --targets local,dgx-spark\n  awpatch rollback\n  awpatch export-awpack --out./dist --pack-id awpatch.rules --version 0.1.0",
+  "see_also": [
+    "awseal",
+    "awpack",
+    "awdk",
+    "awdesk",
+    "awrise"
+  ],
+  "status": "unpublished",
+  "synopsis": "Cryptographically verified security-patch delivery, approval-gated rollout, atomic rollback, and .awpack supply-chain packaging.",
+  "topic": "awpatch"
+}
