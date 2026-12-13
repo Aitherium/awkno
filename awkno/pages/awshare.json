@@ -6,7 +6,8 @@
     "awseal",
     "awrecover",
     "awclassify",
-    "awrtifact"
+    "awrtifact",
+    "awspace"
   ],
   "status": "public",
   "synopsis": "Publish an artifact and fetch it back verified.",

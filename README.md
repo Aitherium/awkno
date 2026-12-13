@@ -18,7 +18,7 @@ awkno is a standalone reference for the Aither World ecosystem — the set of po
 
 Agent systems need documented principles. The Aither World is built on 32 laws derived from real failures on production systems — lessons about gates, silence, atomicity, and delivery that apply to every agent work you build.
 
-The ecosystem itself is <!-- awkno:stats -->88 bricks · 29 stacks · 32 laws<!-- /awkno:stats -->. awkno brings them all into your terminal: any brick's purpose and adoption path, any law's principle and reasoning, any stack's composition and status — all offline, all fast, queryable by keyword, and open to reading and redistribution.
+The ecosystem itself is <!-- awkno:stats -->89 bricks · 29 stacks · 32 laws<!-- /awkno:stats -->. awkno brings them all into your terminal: any brick's purpose and adoption path, any law's principle and reasoning, any stack's composition and status — all offline, all fast, queryable by keyword, and open to reading and redistribution.
 
 ## Quick Start
 
@@ -78,11 +78,11 @@ Shows the overview: command summary, quick start examples, and how to explore fu
 - **awcams** — Private camera recording and one-line event summaries, on storage you own
 - **awcap** — Describe a capability once; call it the same way from CLI, Python, MCP and relay
 - **awclassify** — Classify any document -- what it is, who may read it, who it is for, what it is about
+- **awcode** — Native Rust GPUI IDE for AitherOS, awnix & UprizeOS
 - **awcrowd** — Ask your crowd, keep every answer, and ask the answers a question
 - **awdecide** — One typed-decision contract -- choice / score / bool with a probability -- over a ladder of backends you already run (rules, tiny local models, an LLM's logprobs), fail-closed, with a Brier ledger that resolves every decision against its outcome
 - **awdeck** — An outline becomes a narrated video -- and the file says which voice really spoke it
 - **awdelphi** — Anonymous multi-round expert panels
-- **awdesk** — Aither World Desk -- the desktop body of AitherOS Online: tray, avatars, decision cards, the Living Desktop as an overlay
 - **awdiscord** — Put any agent on Discord as a real bot, with an operator in the loop
 - **awdit** — An append-only audit trail whose gaps are DETECTABLE
 - **awdk** — Build AI agent fleets
@@ -139,6 +139,7 @@ Shows the overview: command summary, quick start examples, and how to explore fu
 - **awsh** — Your terminal answers you -- type a question where a command would go
 - **awshare** — Publish an artifact and fetch it back verified
 - **awskills** — Portable agent skills
+- **awspace** — Turn any README.md or Space template into a GitHub Pages site and AitherSpaces org/profile card
 - **awsprite** — Hatch a companion that grows only from what you teach it, then take it home
 - **awstorage** — Every drive on every node, indexed, classified and diffed -- so you can see what you own before you delete it
 - **awstream** — Dual-stream producer for YouTube Live and Discord Voice with OBS control and a live 1080p Browser Source HUD
@@ -190,7 +191,7 @@ Includes: awsaga, mediaforge, awiris, awsprite, awdesk, awbonsai, awdk, awnode, 
 Includes: awavatar, awdk, awdecide, awsprite, awrtifact, awrun
 - **inference-commons** — Owner directive 2026-09-01: decentralise storage and inference across the aw* stack so anyone's node can join the mesh, share models and resources, and pool inference -- including cross-model KV-cache sharing across nodes. Registered because each plane is real INSIDE the fleet and absent at the public boundary: the overlay (AitherMesh + Conductor onboarding) is deployed and `awnet` fronts it; `awnode` routes to a warm peer; same-model warm-prefix sharing exists as llamacpp_connector + kv_catalog (Nexus) + Strata as the cold tier; cross-model maps exist as lib/gpu/kvtransfer; `awswarm` holds the sub-layer placement math; `aitherkvcache` quantises the cache; `awrtifact` ships the packs; `awnix` is the box a contributor boots. What no brick does yet is let a STRANGER'S node discover a warm prefix, receive a mapper pack, or get settled for serving -- `awcache` is the first of those three; settlement is the external OmniNode plane.
 
-Includes: awnix, awnode, awnet, awswarm, awpool, aitherkvcache, awrtifact, awtunnel, awwall, awedgerunner
+Includes: awnix, awboot, awnode, awnet, awswarm, awpool, aitherkvcache, awrtifact, awtunnel, awwall, awedgerunner
 - **mine-what-you-ran** — The owner's ask, 2026-09-20: mine Claude Code and other agent terminal sessions automatically and turn what they contain into agent packs, skill packs, tool packs, RL outcomes, world-model and awpredict training, AitherCNS state and ARC-solver evidence. awmine reads the transcripts (it is the miner AitherHarvest never had for this source -- measured that day: 954 transcripts changed, zero mined); awtoll prices them; awm keeps the lessons; awdata holds the labelled corpora; awdecide is taught every tool outcome; awskills and the awdk toolpacks are where a repeated procedure becomes a pack; awrise is the wake that runs it on a schedule and records that it ran. The fleet's AitherHarvest, Trainer, Evolution and CNS are CONSUMERS of what awmine emits, never the miner.
 
 Includes: awmine, awtoll, awm, awdecide, awskills, awdk, awrise
@@ -223,7 +224,7 @@ Includes: awgit, awgraph, awrelay, awm
 Includes: awdk, awsh, awsettings, awskills, awknowledge, awkno, awgit, awrelay, awm, awgraph, awfind, awfocus, awprism, awdecide, awvoice
 - **the-daily-driver** — Using every agent, skill and fleet tool from a terminal without Claude Code. awsh is the door, the awdk harness daemon (:8362) is what it opens onto, awnode is the fleet behind it, awdesk's Console is the same door with a face, and the skills are read where they already live. Done when: `adk harness new --harness awdk --agent saga --skill gauntlet` answers as Saga following the protocol (LIVE 2026-09-21, 26 agents generated from config/identities); saga/vera/iris appear in awsh and the desk menu with no hand patch (LIVE); `awsh> /skills` prints host N | genesis N | gateway N | drift 0 (code landed, deploy pending); the desk Command pane routes @agent /skill through the daemon (not started).
 
-Includes: awsh, awdk, awnode, awdesk, awskills
+Includes: awsh, awdk, awcode, awnode, awdesk, awskills
 - **the-front-door** — Who may come in at all, before anything asks who they are: a human check whose verdict is bound to one door and one use, the identity it names, the authority it feeds, and a record of every refusal. Named because the four already existed as four separate answers to one question a stranger asks first.
 
 Includes: awnboard, awnest, awiam, awbac, awdit

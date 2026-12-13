@@ -1,7 +1,7 @@
 {
   "adopt": "Run one numbered script and read what it says it did.",
   "category": "brick",
-  "description": "Kind: corpus\n\nProblem\nOps knowledge lives in people's shell history, so the same recovery gets improvised differently every time it is needed.\n\nInstall\ngit clone https://github.com/Aitherium/AitherZero\n\nQuick start\n  ### Install from Source\n\nDocs\nhttps://aitherium.github.io/AitherZero/",
+  "description": "Kind: corpus\n\nProblem\nOps knowledge lives in people's shell history, so the same recovery gets improvised differently every time it is needed.\n\nInstall\ngit clone https://github.com/Aitherium/AitherZero\n\nQuick start\n  ### Install from Source\n  \n  One line in PowerShell fetches AitherZero, builds and imports it, and runs the\n  `dev-workstation` playbook ([bootstrap.ps1](https://github.com/Aitherium/AitherZero/blob/main/bootstrap.ps1); read it first):\n\nDocs\nhttps://aitherium.github.io/AitherZero/",
   "see_also": [
     "awrecover"
   ],

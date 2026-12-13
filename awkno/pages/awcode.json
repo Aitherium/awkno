@@ -1,0 +1,16 @@
+{
+  "adopt": "Open any repository in a native Rust GPUI workspace with Open VSX extensions and zero Electron overhead.",
+  "category": "brick",
+  "description": "Kind: runtime\n\nProblem\nElectron IDEs burn gigabytes of RAM, couple inline completions to cloud APIs, and split agent chat state across disconnected browser tabs and terminals.\n\nInstall\ngit clone https://github.com/Aitherium/awcode\n\nDocs\nhttps://aitherium.github.io/awcode/",
+  "see_also": [
+    "awrouter",
+    "awgit",
+    "awgraph",
+    "awsh",
+    "awdk",
+    "awnix"
+  ],
+  "status": "public",
+  "synopsis": "Native Rust GPUI IDE for AitherOS, awnix & UprizeOS",
+  "topic": "awcode"
+}
