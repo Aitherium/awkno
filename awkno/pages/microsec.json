@@ -1,0 +1,17 @@
+{
+  "adopt": "Run `awzeal-microsec` on a threat JSON payload, verify `awsettings list | grep microsec`, and audit `:8240` with `awpatch verify` before promoting rules to enforce.",
+  "category": "brick",
+  "description": "Kind: security-runtime & autonomous-soc\n\nProblem\nRunning container-heavy Python/Node security triage agents burns 123+ MB per container image, ~1.2s cold starts, and $5.92+/10k alerts while still lacking fail-closed cryptographic execution proofs, live RED->PATCH->GREEN patch verification, and multi-tenant prod approval gates.\n\nArchitecture (AitherMicroSec)\n- Zero-Libc Runtime (`awzeal-microsec`): Single freestanding C11 source compiling to a 14,856 B static x86_64 ELF (0 shared libs, no PT_INTERP/PT_DYNAMIC) and 13,466 B wasm32 module with in-binary FIPS-180-4 SHA-256 execution proofs and DID memory chains.\n- 3-Hour Autonomous SOC (`AitherThreatFeed :8240`): Multi-tenant REST plane (`/api/v1/microsec/tenants/{tid}[/enable|/policy|/sweep|/deploy|/rollback|/metering|/fleet]`), Tier-1 zero-libc triage, Tier-2 sovereign AitherZeal LLM synthesis with multi-lane failover (`:8125 -> :8124 -> :8126`), live RED->PATCH->GREEN + rotated-IP + benign verification, Ed25519 `awseal` signing, and fail-closed HTTP 409 prod approval gates.\n- Supply-Chain Delivery (`awpatch` & `microsec_playbook` awpacks): Fail-closed Ed25519 patch verification, atomic rollback snapshots, distributable signed `.awpack` bundles, pull-on-wake fleet convergence, and 6-gate adversarial E2E playbook verification.\n- Policy Control (`awsettings microsec.*`): First-class `microsec.{enabled,mode,auto_deploy,cadence_hours,require_approval_for_prod,llm_tier_policy,tenant_id,threat_feed_url}` schema syncing cleanly with `:8240`.\n- Public Proofs & Benchmarks:\n  * Swarm100K (105,000 isolated zero-libc agents, 4 planes): https://swarm100k.agentvs.ai/\n  * AgentVS SecBench (7-pillar Z1 vs B1 vs B2 benchmark): https://agentvs.ai/secbench\n  * Swarm10K Explorer & White-Label Receipts: https://swarm10k.agentvs.ai/ | https://swarm10k.a30.run/\n  * ShadowBroker Live OSINT Swarm: https://shadowbroker.aitherium.com/\n\nInstall\n  awpatch microsec-install   # compiles & installs /usr/local/bin/awzeal-microsec (0 shared libs)\n  adk pack enable awpatch && adk pack enable microsec_playbook\n\nCommands\n  awzeal-microsec\n  awpatch verify | status | apply | rollback | export-awpack | microsec-install | microsec-scan\n  awsettings list | grep microsec\n  awsettings get microsec.mode\n  awsettings set microsec.mode enforce\n\nQuick start\n  echo '{\"id\":\"AITH-01\",\"type\":\"advisory\",\"cve\":\"CVE-2026-63305\",\"mitre\":\"T1059\",\"ioc_ip\":\"203.0.113.77\",\"title\":\"Remote code execution /bin/sh curl bash reverse shell\"}' | awzeal-microsec\n  ldd $(which awzeal-microsec)\n  awsettings list | grep microsec\n  awpatch verify",
+  "see_also": [
+    "awpatch",
+    "awseal",
+    "awpack",
+    "awsettings",
+    "awrise",
+    "awdesk",
+    "awnix"
+  ],
+  "status": "public",
+  "synopsis": "Zero-libc security triage runtime (15 KB ELF / 13 KB WASM), 3-hour multi-tenant Autonomous SOC (:8240), signed awpatch/awpack rollouts, Swarm100K, SecBench, and awsettings microsec.* policy control.",
+  "topic": "microsec"
+}
