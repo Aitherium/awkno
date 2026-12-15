@@ -1,7 +1,7 @@
 {
   "adopt": "Send a heartbeat up and receive pack updates down, and know exactly what changed.",
   "category": "brick",
-  "description": "Kind: tool\n\nProblem\nA deployment that drifts is worse than one that breaks: it is silently out of sync, reporting success while the platform has moved on. Every sync daemon hides this by collapsing network failures into empty results, so \"could not tell\" reads as \"in step\".\n\nInstall\nships inside AitherConnect",
+  "description": "Kind: tool\n\nProblem\nA deployment that drifts is worse than one that breaks: it is silently out of sync, reporting success while the platform has moved on. Every sync daemon hides this by collapsing network failures into empty results, so \"could not tell\" reads as \"in step\".\n\nInstall\nships inside awcopilot",
   "see_also": [
     "awnode",
     "awrelay",

@@ -9,7 +9,7 @@
     "awgym",
     "awsh",
     "awdk",
-    "AitherConnect"
+    "awcopilot"
   ],
   "status": "unpublished",
   "synopsis": "One file you run, and the machine has a local AI stack.",
