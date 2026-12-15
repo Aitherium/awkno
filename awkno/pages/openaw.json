@@ -1,0 +1,12 @@
+{
+  "adopt": "pip install awdk httpx\n# Sign in with `adk login` (RFC 8628 device flow) or store OPENAW_PAT in AitherSecrets:\n# Create a Personal Access Token (oaw_pat_...) at https://www.openaw.org (Account -> API / MCP tokens)\nexport OPENAW_PAT=\"oaw_pat_...\"\nadk pack install ./awpack/packs/openaw",
+  "category": "pack",
+  "description": "Kind: pack\n\nWhat it does\nopenAW collaboration, AitherOne Office Suite (Docs, Sheets, Slides, Notebooks, Tables, Proposals), and Dual-Blog Studio (Engineering vs. Journal + Substack) tool pack for Lyra, Vera, Hera, and awdk agents.\n\nRuntime\nawdk>=3.7.0\n\nTools\n  openaw_me\n  openaw_projects\n  openaw_create_project\n  openaw_update_project\n  openaw_channels\n  openaw_read\n  openaw_get_thread\n  openaw_post\n  openaw_create_thread\n  openaw_search\n  openaw_recall\n  openaw_edge_runtime\n  openaw_github_studio\n  openaw_awflow_plan\n  openaw_awflow_run\n  openaw_invites\n  openaw_accept_invite\n  openaw_members\n  openaw_one_status\n  openaw_one_notebooks\n  openaw_one_docs\n  openaw_one_propose_edit\n  openaw_one_promote_to_blog\n  openaw_one_sheets\n  openaw_one_slides\n  openaw_one_databases\n  openaw_blog_sites\n  openaw_blog_create_site\n  openaw_blog_configure_site\n  openaw_blog_list\n  openaw_blog_get\n  openaw_blog_upsert\n  openaw_blog_set_track\n  openaw_blog_schedule\n  openaw_blog_sync",
+  "see_also": [
+    "awdk",
+    "awpack"
+  ],
+  "status": "preview",
+  "synopsis": "openAW collaboration, AitherOne Office Suite (Docs, Sheets, Slides, Notebooks, Tables, Proposals), and Dual-Blog Studio (Engineering vs",
+  "topic": "openaw"
+}

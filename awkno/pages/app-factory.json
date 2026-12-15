@@ -1,0 +1,12 @@
+{
+  "adopt": "adk pack install ./awpack/packs/app-factory\nadk pack enable app-factory",
+  "category": "pack",
+  "description": "Kind: pack\n\nWhat it does\nComposable customer app factory pack: queue triage, clean-room aw-app-base + customer aw* brick builds, GitHub Pages publishing behind Amber Decision Cards, customer comms drafting via AitherMail, and one-to-many awshare update fanout.\n\nRuntime\nawdk>=3.8.0\n\nTools\n  appfactory_queue_list\n  appfactory_scope_brief\n  appfactory_build_order\n  appfactory_publish_order\n  appfactory_reply_customer\n  appfactory_release_base_update",
+  "see_also": [
+    "awdk",
+    "awpack"
+  ],
+  "status": "preview",
+  "synopsis": "Composable customer app factory pack: queue triage, clean-room aw-app-base + customer aw* brick builds, GitHub Pages publishing behind Amber Decision Cards, customer comms drafting via AitherMail, and one-to-many awshare update fanout.",
+  "topic": "app-factory"
+}

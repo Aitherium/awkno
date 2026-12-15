@@ -1,0 +1,12 @@
+{
+  "adopt": "adk pack install ./awpack/packs/smb-lead-response\nadk pack enable smb-lead-response",
+  "category": "pack",
+  "description": "Kind: pack\n\nWhat it does\nLocal-first inbound lead qualification and response pipeline: score inquiries, draft replies with next-business-day slot proposals, gate sending behind an awdesk Decision Card, log to a local CRM / SalesCompel ledger, and seal .anb receipts with zero cloud egress.\n\nRuntime\nawdk>=3.8.0\n\nTools\n  smb_lead_qualify\n  smb_lead_list\n  smb_lead_get\n  smb_lead_decide\n  smb_lead_log_crm\n  smb_lead_receipt",
+  "see_also": [
+    "awdk",
+    "awpack"
+  ],
+  "status": "preview",
+  "synopsis": "Local-first inbound lead qualification and response pipeline: score inquiries, draft replies with next-business-day slot proposals, gate sending behind an awdesk Decision Card, log to a local CRM / SalesCompel ledger, and seal .anb receipts with zero cloud egress.",
+  "topic": "smb-lead-response"
+}

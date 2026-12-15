@@ -1,0 +1,12 @@
+{
+  "adopt": "adk pack install ./awpack/packs/traffic\nadk pack enable traffic",
+  "category": "pack",
+  "description": "Kind: pack\n\nWhat it does\nLive AitherOS traffic meter, host/LLM resource gauges, and immediate Playground Queue Mode controls.\n\nRuntime\nawdk>=3.8.0\n\nTools\n  traffic_meter_status\n  traffic_mode_set\n  traffic_playground_toggle",
+  "see_also": [
+    "awdk",
+    "awpack"
+  ],
+  "status": "preview",
+  "synopsis": "Live AitherOS traffic meter, host/LLM resource gauges, and immediate Playground Queue Mode controls.",
+  "topic": "traffic"
+}

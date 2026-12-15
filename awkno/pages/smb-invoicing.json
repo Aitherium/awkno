@@ -1,0 +1,12 @@
+{
+  "adopt": "adk pack install ./awpack/packs/smb-invoicing\nadk pack enable smb-invoicing",
+  "category": "pack",
+  "description": "Kind: pack\n\nWhat it does\nLocal-first invoice and receipt triage for small businesses: extract line items, detect exact/fuzzy duplicates and math anomalies, gate payment export behind an awdesk Decision Card, export accounting CSV/JSON with 0 bytes sent to cloud, and seal replayable .anb receipts.\n\nRuntime\nawdk>=3.8.0\n\nTools\n  smb_invoice_triage\n  smb_invoice_list\n  smb_invoice_get\n  smb_invoice_decide\n  smb_invoice_export\n  smb_invoice_receipt",
+  "see_also": [
+    "awdk",
+    "awpack"
+  ],
+  "status": "preview",
+  "synopsis": "Local-first invoice and receipt triage for small businesses: extract line items, detect exact/fuzzy duplicates and math anomalies, gate payment export behind an awdesk Decision Card, export accounting CSV/JSON with 0 bytes sent to cloud, and seal replayable .anb receipts.",
+  "topic": "smb-invoicing"
+}

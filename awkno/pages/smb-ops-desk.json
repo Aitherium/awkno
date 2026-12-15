@@ -1,0 +1,12 @@
+{
+  "adopt": "adk pack install ./awpack/packs/smb-ops-desk\nadk pack enable smb-ops-desk",
+  "category": "pack",
+  "description": "Kind: pack\n\nWhat it does\nDaily local morning brief and Decision Card inbox digest for small business owners: aggregate orders, leads, flagged invoices, stale follow-up batches, and operational exceptions across the SMB Field Kit with zero terminal and zero cloud egress, sealing replayable .anb receipts.\n\nRuntime\nawdk>=3.8.0\n\nTools\n  smb_ops_record_exception\n  smb_ops_inbox_digest\n  smb_ops_morning_brief\n  smb_ops_decide_brief\n  smb_ops_list_briefs\n  smb_ops_receipt",
+  "see_also": [
+    "awdk",
+    "awpack"
+  ],
+  "status": "preview",
+  "synopsis": "Daily local morning brief and Decision Card inbox digest for small business owners: aggregate orders, leads, flagged invoices, stale follow-up batches, and operational exceptions across the SMB Field Kit with zero terminal and zero cloud egress, sealing replayable .anb receipts.",
+  "topic": "smb-ops-desk"
+}

@@ -1,0 +1,12 @@
+{
+  "adopt": "adk pack install ./awpack/packs/smb-order-intake\nadk pack enable smb-order-intake",
+  "category": "pack",
+  "description": "Kind: pack\n\nWhat it does\nLocal-first order and quote intake for small businesses: extract structured line items from emails, PDFs, or web forms, gate approval with an awdesk Decision Card, export approved orders to CSV/ERP JSON, and seal replayable .anb receipts with zero cloud egress.\n\nRuntime\nawdk>=3.8.0\n\nTools\n  smb_order_extract\n  smb_order_list\n  smb_order_get\n  smb_order_decide\n  smb_order_export\n  smb_order_receipt",
+  "see_also": [
+    "awdk",
+    "awpack"
+  ],
+  "status": "preview",
+  "synopsis": "Local-first order and quote intake for small businesses: extract structured line items from emails, PDFs, or web forms, gate approval with an awdesk Decision Card, export approved orders to CSV/ERP JSON, and seal replayable .anb receipts with zero cloud egress.",
+  "topic": "smb-order-intake"
+}

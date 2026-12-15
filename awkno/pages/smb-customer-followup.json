@@ -1,0 +1,12 @@
+{
+  "adopt": "adk pack install ./awpack/packs/smb-customer-followup\nadk pack enable smb-customer-followup",
+  "category": "pack",
+  "description": "Kind: pack\n\nWhat it does\nScheduled local awrise sweep of stale quotes and customers: detect overdue follow-ups, draft personalized reminders, gate dispatch behind one awdesk Decision Card batch sign-off, and seal replayable .anb receipts with zero cloud egress.\n\nRuntime\nawdk>=3.8.0\n\nTools\n  smb_followup_upsert_record\n  smb_followup_sweep\n  smb_followup_list\n  smb_followup_decide_batch\n  smb_followup_schedule_spec\n  smb_followup_receipt",
+  "see_also": [
+    "awdk",
+    "awpack"
+  ],
+  "status": "preview",
+  "synopsis": "Scheduled local awrise sweep of stale quotes and customers: detect overdue follow-ups, draft personalized reminders, gate dispatch behind one awdesk Decision Card batch sign-off, and seal replayable .anb receipts with zero cloud egress.",
+  "topic": "smb-customer-followup"
+}

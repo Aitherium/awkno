@@ -1,0 +1,15 @@
+{
+  "adopt": "Compose a local track via Iris/ACE Music, download from your deck, or publish a scoped share link from one stdlib CLI.",
+  "category": "brick",
+  "description": "Kind: tool\n\nProblem\nGenerating audio or soundtrack assets for agents and broadcasts usually means uploading prompts to hosted music APIs with opaque licensing and no local artifact Vault or access controls.\n\nInstall\nnot on PyPI yet (pending publish); builds in-tree (`pip install -e AitherOS/packages/awmusic`)\n\nCommands\n  awmusic",
+  "see_also": [
+    "awrtifact",
+    "awshare",
+    "awvoice",
+    "awdk",
+    "awdeck"
+  ],
+  "status": "unpublished",
+  "synopsis": "Sovereign audio deck",
+  "topic": "awmusic"
+}

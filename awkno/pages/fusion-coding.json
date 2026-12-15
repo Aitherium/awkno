@@ -1,0 +1,12 @@
+{
+  "adopt": "# Install and enable the fusion-coding tool pack locally:\nadk pack build awpack/packs/fusion-coding\nadk pack install awpack/packs/fusion-coding/dist/fusion-coding-1.0.0.tar.gz\nadk pack enable fusion-coding",
+  "category": "pack",
+  "description": "Kind: pack\n\nWhat it does\nFirst-party AitherOS Fusion coding and business-to-delivery tool pack: multi-tier code editing (Neurons + MCTS checkpoints + Ignis), tenant policy and preset management, live usage telemetry, and zeroauthy -> SalesCompel -> openaw.org -> Fusion delivery pipelines.\n\nRuntime\nawdk>=3.8.0\n\nTools\n  fusion_coding_run\n  fusion_coding_policy\n  fusion_coding_usage\n  fusion_coding_deliver",
+  "see_also": [
+    "awdk",
+    "awpack"
+  ],
+  "status": "preview",
+  "synopsis": "First-party AitherOS Fusion coding and business-to-delivery tool pack: multi-tier code editing (Neurons + MCTS checkpoints + Ignis), tenant policy and preset management, live usage telemetry, and zeroauthy -> SalesCompel -> openaw.org -> Fusion delivery pipelines.",
+  "topic": "fusion-coding"
+}

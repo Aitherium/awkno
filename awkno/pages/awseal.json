@@ -6,7 +6,8 @@
     "awshare",
     "awdit",
     "awrena",
-    "awrtifact"
+    "awrtifact",
+    "awpatch"
   ],
   "status": "public",
   "synopsis": "Sign an artifact so a stranger can verify it.",

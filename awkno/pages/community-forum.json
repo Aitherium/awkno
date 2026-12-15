@@ -1,0 +1,20 @@
+{
+  "adopt": null,
+  "category": "stack",
+  "description": "Durable public and client knowledge paired with real-time chat, zero-egress compliance, and verifiable crowd synthesis: Discourse driven safely over CLI, MCP and verified webhooks (awdiscourse), identity over OpenID Connect (awiam) with humanity attestation (awnest), email replies (awmail), write approvals (awdecide), egress and seal checks (awwall, awseal), crowd querying (awcrowd), and live room digests (awrelay, awdiscord).\n\nIncludes: awdiscourse, awiam, awnest, awmail, awdecide, awcrowd, awwall, awseal, awrelay, awdiscord",
+  "see_also": [
+    "awdiscourse",
+    "awiam",
+    "awnest",
+    "awmail",
+    "awdecide",
+    "awcrowd",
+    "awwall",
+    "awseal",
+    "awrelay",
+    "awdiscord"
+  ],
+  "status": "partial",
+  "synopsis": "Sovereign community forum",
+  "topic": "community-forum"
+}
