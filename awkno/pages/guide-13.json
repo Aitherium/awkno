@@ -1,0 +1,19 @@
+{
+  "adopt": null,
+  "body": "DO\n\n1.  $ awkno sovereign-book-factory\n     you should see: the book factory stack: canon gate, failure seeds, twin PDF/EPUB, and awshare verification\n     if not: Update awkno (`pip install -U awkno`) or regenerate from ecosystem.yaml.\n2.  $ awkno sovereign-gift-door\n     you should see: the gift-link stack: awshare bundle + awnboard GrantLedger + awnest VerifiedHuman\n     if not: Run `awkno list` to check installed stacks.\n3.  $ awkno law 33 && awkno law 34\n     you should see: Law 33 (perplexity lies below 2 bits) and Law 34 (a silent cap returns 200)\n     if not: Regenerate awkno pages with `python awkno/generate.py`.\n\ndone when:  $ awkno --self-test\n     you should see: self-test passes with zero missing pages or boundary leaks\n\nWHAT YOU LEARNED\n\n- Local silicon can run 35B MoE at 1.75-bit ternary (8.79 GiB), 1M-token KV caches in 12.81 GiB, and 110,000 zero-libc agents in 17.3s for zero cloud token spend.\n- Every book claim, citation, rendered page, and TTS audio clip must pass an executable oracle that can fail.\n- Gift distribution should never expose raw bucket URLs; combine awshare digests with revocable awnboard invitations and optional awnest human checks.",
+  "category": "guide",
+  "description": "Chapter 13 of 14 -- Distill a year of live local-AI engineering (ternary QAT, 1M KV cache, zero-libc swarms, hard oracles) into a verified field manual, documentary, and giftable awshare bundle.\n\nAbout 20 minutes. Read online: https://aitherium.github.io/awknowledge/path/13-year-one-field-manual.html",
+  "see_also": [
+    "awsaga",
+    "awshare",
+    "awnboard",
+    "awnest",
+    "awbench",
+    "aitherkvcache",
+    "guide-14"
+  ],
+  "slug": "13-year-one-field-manual",
+  "status": "published",
+  "synopsis": "Sovereign AI Systems Engineering — Year One index",
+  "topic": "guide-13"
+}

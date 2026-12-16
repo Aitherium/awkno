@@ -1,0 +1,17 @@
+{
+  "adopt": null,
+  "body": "DO\n\n1.  $ awkno awpredict\n     you should see: the world-model engine protocol and adapter checks\n     if not: Run `awkno -k world` to locate world-model bricks.\n2.  $ awkno law 35\n     you should see: Law 35: simulate before you mutate and turn prediction-minus-observation deltas into gated learning\n     if not: Regenerate awkno pages with `python awkno/generate.py`.\n\ndone when:  $ awkno law 35 --plain | head -n 3\n     you should see: Simulate before you mutate\n\nWHAT YOU LEARNED\n\n- Year One solved substrate (local inference, KV cache, zero-libc swarms, permits, hard oracles); Year Two puts predictive simulation inside the engineering loop.\n- {'Four pillars': 'pre-commit blast-radius simulation, counterfactual rollouts against hard oracles, surprise-driven online learning (closing corpus silence), and unified multi-modal world state.'}\n- A world model for engineering earns its keep by preventing failed builds, OOMs, and port collisions before a single file or container changes.",
+  "category": "guide",
+  "description": "Chapter 14 of 14 -- Move from reactive edit-and-pray loops to predictive world models that simulate blast radius, run counterfactual rollouts, and train online from surprise deltas.\n\nAbout 15 minutes. Read online: https://aitherium.github.io/awknowledge/path/14-year-two-world-models.html",
+  "see_also": [
+    "awpredict",
+    "awgraph",
+    "awgit",
+    "awbench",
+    "awsaga"
+  ],
+  "slug": "14-year-two-world-models",
+  "status": "published",
+  "synopsis": "Year Two — World Models in Agentic Engineering",
+  "topic": "guide-14"
+}
