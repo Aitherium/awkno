@@ -1,0 +1,17 @@
+{
+  "adopt": "Evaluate one host telemetry JSON snapshot with `awact evaluate` or render a boot-on-start out-of-band runner install plan with `awact enroll` -- zero local daemon or LLM required.",
+  "category": "brick",
+  "description": "Kind: tool\n\nProblem\nWhen a host hits a GPU VMBus D-state deadlock, kernel non-paged pool leak, or 99%-full guest rootfs, local agents, local LLMs, and tunnels fail together. Waiting for manual login turns routine wedges into multi-hour outages.\n\nInstall\ngit clone https://github.com/Aitherium/awact\n\nCommands\n  awact\n\nQuick start\n  pip install -e.\n  awact --self-test\n  awact evaluate --input host-telemetry.json\n  awact enroll --platform linux-arm64 --endpoint edge-node-01 --repo-url https://github.com/org/repo\n  awact workflow --endpoint edge-node-01 --output.github/workflows/awact-watchdog.yml\n\nDocs\nhttps://aitherium.github.io/awact/",
+  "see_also": [
+    "awlert",
+    "awrecover",
+    "awpatch",
+    "awrise",
+    "awdit",
+    "awdk",
+    "awnix"
+  ],
+  "status": "public",
+  "synopsis": "Out-of-band GitHub Actions runner substrate for autonomous host watchdogs, cloud LLM triage swarms, and fail-closed remote recovery.",
+  "topic": "awact"
+}

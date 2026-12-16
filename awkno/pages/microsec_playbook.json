@@ -1,0 +1,12 @@
+{
+  "adopt": "adk pack validate ./packs/microsec_playbook\nadk pack build ./packs/microsec_playbook -o ./dist\nadk pack install ./dist/microsec_playbook-0.2.1.tar.gz\nadk pack enable microsec_playbook",
+  "category": "pack",
+  "description": "Kind: pack\n\nWhat it does\nAutonomous zero-to-verified Awzeal MicroSec setup playbook and ToolPack: honest degraded-lane preflight (surfaces dead primary DGX Spark lanes), zero-libc 13 KB WASM / 15 KB static ELF runtime build, 3h Autonomous SOC bootstrap, 6-gate E2E verification with live Tier-2 inference health/latency gate, B2-gated Hugging Face release staging, and Swarm100K/SecBench references.\n\nRuntime\nawdk>=3.8.0\n\nNeeds\nawpatch\n\nTools\n  microsec_playbook_preflight\n  microsec_playbook_build_runtime\n  microsec_playbook_bootstrap_soc\n  microsec_playbook_verify_e2e\n  microsec_playbook_stage_hf",
+  "see_also": [
+    "awdk",
+    "awpack"
+  ],
+  "status": "published",
+  "synopsis": "Autonomous zero-to-verified Awzeal MicroSec setup playbook and ToolPack: honest degraded-lane preflight (surfaces dead primary DGX Spark lanes), zero-libc 13 KB WASM / 15 KB static ELF runtime build, 3h Autonomous SOC bootstrap, 6-gate E2E verification with live Tier-2 inference health/latency gate, B2-gated Hugging Face release staging, and Swarm100K/SecBench references.",
+  "topic": "microsec_playbook"
+}

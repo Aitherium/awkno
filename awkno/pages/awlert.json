@@ -9,7 +9,8 @@
     "awtunnel",
     "awrelay",
     "awdiscord",
-    "awnix"
+    "awnix",
+    "awact"
   ],
   "status": "public",
   "synopsis": "Tamper-evident, Ed25519-signed and AES-256-GCM encrypted lifecycle alerts for services, container updates and atomic OS transitions.",

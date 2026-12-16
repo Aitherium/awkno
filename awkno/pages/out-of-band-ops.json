@@ -1,0 +1,17 @@
+{
+  "adopt": null,
+  "category": "stack",
+  "description": "Keep an independent cloud-driven control plane alive on every managed host through boot-on-start GitHub Actions runner services so when local WSL, GPUs, tunnels, or LLMs wedge, off-box agents still perceive the fault, triage it as a parallel cloud LLM swarm, deliver signed alerts, execute cooldown-gated recovery or verified patches, and record an append-only audit trail.\n\nIncludes: awact, awlert, awrecover, awpatch, awrise, awdit, awdk",
+  "see_also": [
+    "awact",
+    "awlert",
+    "awrecover",
+    "awpatch",
+    "awrise",
+    "awdit",
+    "awdk"
+  ],
+  "status": "partial",
+  "synopsis": "Out-of-Band Autonomous Recovery",
+  "topic": "out-of-band-ops"
+}
