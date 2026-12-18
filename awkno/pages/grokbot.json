@@ -1,0 +1,14 @@
+{
+  "adopt": "Run `curl -fsSL https://aitherium.com/grokbot.sh | bash` or `adk integrate grokbot` inside a GrokBot VM to unlock awsh-tui v4.5.1+, local tools, persistent :8362 + Xfce autostart daemons, and 2,542 routed MCP tools.",
+  "category": "guide",
+  "description": "Kind: integration-product\n\nProblem\nSetting up AitherOS inside a standalone GrokBot Linux desktop sandbox previously required manual plugin fixes, re-enabling local terminal/file toolsets, starting the :8362 harness daemon, and configuring non-systemd Xfce persistence.\n\nOne-Paste GrokBot Setup (https://aitherium.com/grokbot)\n  curl -fsSL https://aitherium.com/grokbot.sh | bash\n  adk integrate grokbot [--provider xai|deepseek|google-ai-ultra|aitherium] [--workspace /workspace/aither-grokbot] [--json]\n\nWhat It Configures\n  1. Upgrades awsh-tui>=4.5.1 (wheel plugin auto-install fix) and awdk.\n  2. Keeps local terminal, file, skills, cron & aitheros toolsets enabled (clears agent.disabled_toolsets).\n  3. Auto-detects working model provider from env keys or signed-in Aitherium account.\n  4. Starts 127.0.0.1:8362 via `adk harness ensure` and writes ~/.config/autostart/*.desktop for non-systemd Xfce VMs.\n  5. Scaffolds /workspace/aither-grokbot/{x-research,drafts,weekly,GOAL.md,skills/grokbot-aitheros-handoff/SKILL.md}.\n  6. Signs in via RFC 8628 `adk login` to unlock paid entitlements (`grokbot_power_pack` $29 / `Aither Pass` $20/mo / `grokbot_concierge_setup` $149).\n\nVerify\n  adk harness health && awsh cron doctor && adk whoami\n\nDocs\nhttps://aitherium.com/grokbot\nhttps://developer.aitherium.com/developers/grokbot-power-pack",
+  "see_also": [
+    "awsh",
+    "awdk",
+    "awpack",
+    "awskills"
+  ],
+  "status": "public",
+  "synopsis": "One-paste AitherOS Power Pack for GrokBot VMs — awsh-tui v4.5.1+, local tools, persistent Xfce daemons, live X-research handoff, and 2,542 MCP tools.",
+  "topic": "grokbot"
+}

@@ -9,7 +9,8 @@
     "fusion-coding",
     "awdesk",
     "awfind",
-    "awrelay"
+    "awrelay",
+    "grokbot"
   ],
   "status": "public",
   "synopsis": "Sovereign AitherOS 3-pane terminal agent TUI — local GPUs, Google AI Ultra / Claude / Codex OAuth, Copilot Fusion, plugins, and agent/skill/tool packs.",
