@@ -1,10 +1,8 @@
 {
   "adopt": "Dispatch one public-safe job to a public mirror's free runner and watch it execute.",
   "category": "brick",
-  "description": "Kind: runtime\n\nProblem\nThe monorepo's hosted runners are billing-dead and its self-hosted pool is CPU-bound, while the public mirrors run free hosted CI that only ever executes their own sync and publish lanes. The capacity is real and not pooled: nothing routes monorepo public-safe work to it.\n\nInstall\npip install awpool\n\nCommands\n  awpool\n  adk pool {worker|hub|status|plan}   # Phone + PC RAM pooling wizard: https://aitherium.com/pool\n\nQuick start\n  pip install awpool\n  awpool peers # who is reachable right now\n  awpool status # per-peer model state (warm/cold/unknown)\n  awpool pick qwen3-8b # where should it serve from NOW\n  awpool warm qwen3-8b # ask that peer to load it\n  awpool park qwen3-8b # ask that peer to unload it\n\nPhone + PC Pool\n  https://aitherium.com/pool (pool spare Android phones + PC over Wi-Fi or Tailscale VPN)\n  https://huggingface.co/Aitherium/AitherBits-4B-v3-Omni (1.91 GiB native voice + vision)\n\nDocs\nhttps://aitherium.github.io/awpool/\nhttps://aitherium.com/pool",
+  "description": "Kind: runtime\n\nProblem\nThe monorepo's hosted runners are billing-dead and its self-hosted pool is CPU-bound, while the public mirrors run free hosted CI that only ever executes their own sync and publish lanes. The capacity is real and not pooled: nothing routes monorepo public-safe work to it.\n\nInstall\npip install awpool\n\nCommands\n  awpool\n\nQuick start\n  pip install awpool\n  awpool peers # who is reachable right now\n  awpool status # per-peer model state (warm/cold/unknown)\n  awpool pick qwen3-8b # where should it serve from NOW\n  awpool warm qwen3-8b # ask that peer to load it\n  awpool park qwen3-8b # ask that peer to unload it\n\nDocs\nhttps://aitherium.github.io/awpool/",
   "see_also": [
-    "personal-mesh-pool",
-    "aitherbits-omni",
     "awrun",
     "awnet",
     "awdk"

@@ -1,18 +1,17 @@
 {
-  "adopt": "Install awsh-tui, connect Google AI Ultra / Claude / Codex / local GPUs or Aither Copilot Fusion, and extend it with plugins and packs.",
+  "adopt": "Type a question at your prompt and get an answer instead of \"command not found\".",
   "category": "brick",
-  "description": "Kind: tool\n\nProblem\nSwitching between local $0 GPUs, frontier AI subscriptions (Google AI Ultra, Claude, OpenAI Codex), multi-tier Copilot Fusion, and MCP tools should happen in one terminal cockpit without re-authenticating or editing raw YAML by hand.\n\nInstall\ncurl -fsSL https://a30.sh/awsh | sh\nirm a30.run/awsh | iex\n\nConnect Providers\n  awsh model                           # 5-choice setup wizard (Aither Router, Aitherium, Frontier Subs, 40+ providers)\n  awsh auth add google-ai-ultra        # Google AI Ultra subscription (Gemini 4 Neon / Hydrogen / Carbon OAuth)\n  awsh auth add openai-codex           # ChatGPT Plus / Pro OAuth\n  awsh auth add anthropic              # Claude OAuth or API key\n  aither setup connect                 # Aitherium Account & AitherMesh (RFC 8628 device flow)\n  awsh auth status                     # Inspect active credentials across all providers\n\nAither Copilot Fusion\n  # Sovereign $0 multi-tier execution: RTX 5090 aitherzeal-35b + DGX Spark Architect + Ignis Verifier\n  # Endpoint: https://fusion.a30.services/v1 (or local Aither Router :8150)\n  # Models:   aither-fusion-sovereign ($0 local), aither-fusion-balanced, aither-fusion-max\n  # In-TUI:   aither_fusion tool via bundled aitheros plugin (preset=\"sovereign\")\n\nPhone + PC Local Pool\n  # Pool spare unlocked Android phones + PC -> http://127.0.0.1:8080/v1 (https://aitherium.com/pool)\n  # Or serve AitherBits-4B-v3-Omni (1.91 GiB native voice+vision) on :10000 (huggingface.co/Aitherium/AitherBits-4B-v3-Omni)\n  adk pool hub --peers \"100.64.0.10:50052\" --model auto && awsh model\n\nPlugins and Packs\n  awsh plugins browse                  # Browse the curated plugin catalog (model providers, tools, connectors)\n  awsh plugins search <query>          # Search plugins (e.g. google, telegram, memory)\n  awsh plugins install <name> --enable # Install & hot-reload into the running gateway\n  awsh plugins install <owner/repo> --enable\n  awsh plugins capabilities            # Audit declared vs granted plugin permissions\n  awsh plugins pack                    # Export/apply declarative hermes-pack.yaml bundles\n  adk pack search <query>              # Discover sovereign Agent Packs, Skill Packs & Tool Packs\n  adk pack install <pack> && adk pack enable <pack>\n  adk skills search <query>            # Discover portable agentskills.io SKILL.md bundles\n  adk skills install <skill>\n\nInside the TUI\n  /tutorial                            # 5-step interactive quickstart & setup cheatsheet\n  /login [google|codex|claude|aitherium]\n  /model                               # Switch connected providers/models (or pick + Connect / Sign in...)\n  /cockpit                             # 3-pane multi-node Workstation Cockpit\n  /resume [1,2]                        # Resume one or multiple sessions side-by-side\n  /posture                             # Live GPU VRAM, active models & lease status\n  /tools · /skills · /mcp · /plugins   # Toggle tools, skills, MCP servers & plugins\n\nDocs\nhttps://docs.aitherium.com/docs/awsh\nhttps://developer.aitherium.com/developers/awsh-tui-setup",
+  "description": "Kind: tool\n\nProblem\nA shell has exactly one response to a line it does not recognise: command not found. So the moment you want to look something up you leave the terminal for a browser and lose the directory, the environment and the session you were already in -- when everything needed to answer you was right there.\n\nInstall\nnpm i -g @aitherium/awsh\n\nQuick start\n  $ how do I rotate this cert without dropping the tunnel\n  bash: how: command not found\n\nIn Claude Code\n  command                awsh\n  command                adk tui\n\nDocs\nhttps://aitherium.github.io/awsh/",
   "see_also": [
     "awdk",
-    "awpack",
-    "awskills",
-    "fusion-coding",
-    "awdesk",
     "awfind",
-    "awrelay",
-    "grokbot"
+    "awbrowse",
+    "awembed",
+    "awdesk",
+    "awvoice",
+    "awrelay"
   ],
   "status": "public",
-  "synopsis": "Sovereign AitherOS 3-pane terminal agent TUI — local GPUs, Google AI Ultra / Claude / Codex OAuth, Copilot Fusion, plugins, and agent/skill/tool packs.",
+  "synopsis": "Your terminal answers you -- type a question where a command would go.",
   "topic": "awsh"
 }

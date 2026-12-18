@@ -1,0 +1,18 @@
+{
+  "adopt": "Run `awneuron fire \"check auth callers and git state\"` and inspect the parallel per-brick context block.",
+  "category": "brick",
+  "description": "Kind: tool\n\nProblem\nSequential tool lookups burn turns and latency before an agent even sees the repo state, call-graph blast radius, world-model surprise, or security posture. A single slow lookup can drop the entire batch if each sensor does not carry its own isolation budget.\n\nInstall\nnot on PyPI yet (pending publish); install from source (`AitherOS/packages/awneuron`)\n\nCommands\n  awneuron\n\nQuick start\n  pip install awneuron\n  awneuron list\n  awneuron fire \"check auth callers and recent git changes\" --cwd.",
+  "see_also": [
+    "awpredict",
+    "awm",
+    "awgraph",
+    "awgit",
+    "awrecurse",
+    "awrepl",
+    "awrise",
+    "awpatch"
+  ],
+  "status": "unpublished",
+  "synopsis": "Parallel auto-firing cognitive neuron swarms across code, memory, git, world-model, routines, and MicroSec.",
+  "topic": "awneuron"
+}
