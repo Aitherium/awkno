@@ -1,7 +1,7 @@
 {
   "adopt": "Run `awneuron fire \"check auth callers and git state\"` and inspect the parallel per-brick context block.",
   "category": "brick",
-  "description": "Kind: tool\n\nProblem\nSequential tool lookups burn turns and latency before an agent even sees the repo state, call-graph blast radius, world-model surprise, or security posture. A single slow lookup can drop the entire batch if each sensor does not carry its own isolation budget.\n\nInstall\npip install awneuron\n\nCommands\n  awneuron\n\nQuick start\n  pip install awneuron\n  awneuron list\n  awneuron fire \"check auth callers and recent git changes\" --cwd.",
+  "description": "Kind: tool\n\nProblem\nSequential tool lookups burn turns and latency before an agent even sees the repo state, call-graph blast radius, world-model surprise, or security posture. A single slow lookup can drop the entire batch if each sensor does not carry its own isolation budget.\n\nInstall\npip install awneuron\n\nCommands\n  awneuron\n\nQuick start\n  # Core swarm runner (zero required dependencies)\n  pip install awneuron\n  \n  # With all 7 cognitive brick integrations\n  pip install 'awneuron[all]'\n\nDocs\nhttps://aitherium.github.io/awneuron/",
   "see_also": [
     "awpredict",
     "awm",
@@ -12,7 +12,7 @@
     "awrise",
     "awpatch"
   ],
-  "status": "unpublished",
+  "status": "public",
   "synopsis": "Parallel auto-firing cognitive neuron swarms across code, memory, git, world-model, routines, and MicroSec.",
   "topic": "awneuron"
 }

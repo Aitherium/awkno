@@ -18,7 +18,7 @@ awkno is a standalone reference for the Aither World ecosystem — the set of po
 
 Agent systems need documented principles. The Aither World is built on 32 laws derived from real failures on production systems — lessons about gates, silence, atomicity, and delivery that apply to every agent work you build.
 
-The ecosystem itself is <!-- awkno:stats -->90 bricks · 31 stacks · 32 laws<!-- /awkno:stats -->. awkno brings them all into your terminal: any brick's purpose and adoption path, any law's principle and reasoning, any stack's composition and status — all offline, all fast, queryable by keyword, and open to reading and redistribution.
+The ecosystem itself is <!-- awkno:stats -->92 bricks · 31 stacks · 32 laws<!-- /awkno:stats -->. awkno brings them all into your terminal: any brick's purpose and adoption path, any law's principle and reasoning, any stack's composition and status — all offline, all fast, queryable by keyword, and open to reading and redistribution.
 
 ## Quick Start
 
@@ -84,6 +84,7 @@ Shows the overview: command summary, quick start examples, and how to explore fu
 - **awdecide** — One typed-decision contract -- choice / score / bool with a probability -- over a ladder of backends you already run (rules, tiny local models, an LLM's logprobs), fail-closed, with a Brier ledger that resolves every decision against its outcome
 - **awdeck** — An outline becomes a narrated video -- and the file says which voice really spoke it
 - **awdelphi** — Anonymous multi-round expert panels
+- **awdesk** — Aither World Desk -- the desktop body of AitherOS Online: tray, avatars, decision cards, the Living Desktop as an overlay
 - **awdiscord** — Put any agent on Discord as a real bot, with an operator in the loop
 - **awdit** — An append-only audit trail whose gaps are DETECTABLE
 - **awdk** — Build AI agent fleets
@@ -111,6 +112,7 @@ Shows the overview: command summary, quick start examples, and how to explore fu
 - **awnboard** — A front gate you can put in front of anything, and hand someone the key to
 - **awnest** — Prove there is a human before you let them into the nest
 - **awnet** — The agentic web
+- **awneuron** — Parallel auto-firing cognitive neuron swarms across code, memory, git, world-model, routines, and MicroSec
 - **awnix** — A Linux you can hand to an agent
 - **awnode** — A lightweight local gateway
 - **awpack** — First-party agent packs
