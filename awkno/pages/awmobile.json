@@ -1,0 +1,16 @@
+{
+  "adopt": "Build a self-contained native Android phone, Android XR glasses, or Wear OS APK straight from the Android SDK with one Python command and zero Gradle or AndroidX dependencies.",
+  "category": "brick",
+  "description": "Kind: runtime\n\nProblem\nShipping native Android phone, Wear OS watch, and Android XR glasses clients inside a Python toolkit bundles mobile Java/NDK sources into a package registry tree where strangers do not expect them, while typical Android toolchains pull gigabytes of Gradle plugins and proprietary SDK wrappers.\n\nInstall\nsee the repo -- build APKs directly with the Android SDK (python3 awmobile/aither/build.py)\n\nQuick start\n  # Phone + Android XR APK\n  python3 awmobile/aither/build.py\n  \n  # Play-Protect-clean Family Shield flavor\n  python3 awmobile/aither/build.py --family-shield\n  \n  # Wear OS companion APK\n  python3 awmobile/aither/build.py --wear\n  \n  # Watch Face APK\n  python3 awmobile/aither/build.py --watchface\n  \n  # Optional on-device native NDK engines\n  python3 awmobile/aither/build_llama.py\n  python3 awmobile/aither/build_awzeal_android.py",
+  "see_also": [
+    "awxr",
+    "awdk",
+    "awnix",
+    "awvoice",
+    "awnode",
+    "awdesk"
+  ],
+  "status": "unpublished",
+  "synopsis": "Native Android phone, Android XR glasses, and Wear OS companion apps built straight from the Android SDK",
+  "topic": "awmobile"
+}
