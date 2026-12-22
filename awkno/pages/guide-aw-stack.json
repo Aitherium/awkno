@@ -1,0 +1,15 @@
+{
+  "adopt": "Bootstrap with `adk harness up --profile standard --dry-run` before wiring individual bricks.",
+  "category": "guide",
+  "description": "Kind: guide\n\nSummary\nFour interlocking blueprints over the 82-brick aw* stack: Sovereign Coding Spine (awharness + awgit + awfind + awgraph + awm + awdecide + awrise + awrelay), Multi-Device Mesh + Remote Control, Local Inference/Confinement (awzeal + awrouter + awpool + awrun + awwall + awseal), and awpack authoring.\n\nQuick start\n  adk harness up --profile standard --dry-run\n  adk harness parts\n  awkno --list\n\nDocs\nhttps://developer.aitherium.com/developers/aw-stack-integration",
+  "see_also": [
+    "awharness",
+    "awgit",
+    "awfind",
+    "awm",
+    "guide-aithermesh"
+  ],
+  "status": "public",
+  "synopsis": "End-to-end integration blueprints for wiring the aw* brick stack into one sovereign agent system",
+  "topic": "guide-aw-stack"
+}

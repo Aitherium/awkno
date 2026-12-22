@@ -1,0 +1,14 @@
+{
+  "adopt": "Use `awmodel imagine` and `awmodel predict` to evaluate candidate actions and surprise before executing them.",
+  "category": "brick",
+  "description": "Kind: tool\n\nProblem\nWorld-model rollouts (JEPA latent predictors), tabular memory dynamics, and online transition journals usually live behind incompatible APIs.\n\nInstall\npip install awmodel\npip install 'awmodel[all]'\n\nCommands\n  awmodel status\n  awmodel doctor\n  awmodel imagine --state <vec> --actions <json>\n  awmodel predict\n\nQuick start\n  pip install awmodel\n  awmodel status\n  awmodel doctor\n  awmodel imagine --state \"0.1,0.2,0.3,0.4\" --actions \"[[0.5,0.0],[0.0,0.5]]\"\n\nDocs\nhttps://github.com/Aitherium/awmodel",
+  "see_also": [
+    "awpredict",
+    "awengine",
+    "awm",
+    "awneuron"
+  ],
+  "status": "public",
+  "synopsis": "Unified Aither World Model facade joining JEPA rollouts (awpredict), awm tabular dynamics, and transition journals",
+  "topic": "awmodel"
+}

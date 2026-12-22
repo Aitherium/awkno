@@ -1,0 +1,12 @@
+{
+  "adopt": "adk pack validate ./awpack/packs/proton-dev\nadk pack build ./awpack/packs/proton-dev -o /tmp/proton-dev-dist\nadk pack install /tmp/proton-dev-dist/proton-dev-0.1.0.tar.gz\nadk pack enable proton-dev",
+  "category": "pack",
+  "description": "Kind: pack\n\nWhat it does\nProton for Developers sovereign vault, Drive escrow, and Lumo privacy-tier agent pack: audited pass-cli vault status/listing/secret reads with hard Aither-Breakglass separation of duties, AitherSecrets mirror sync, native proton-drive CLI operations, RKE004/SK004 escrow checks, and Lumo API chat.\n\nRuntime\nawdk>=4.2.0\n\nTools\n  proton_pass_status\n  proton_pass_list\n  proton_pass_get_secret\n  proton_pass_mirror_sync\n  proton_pass_agent_audit\n  proton_drive_list\n  proton_drive_upload\n  proton_escrow_status\n  proton_lumo_chat",
+  "see_also": [
+    "awdk",
+    "awpack"
+  ],
+  "status": "published",
+  "synopsis": "Proton for Developers sovereign vault, Drive escrow, and Lumo privacy-tier agent pack: audited pass-cli vault status/listing/secret reads with hard Aither-Breakglass separation of duties, AitherSecrets mirror sync, native proton-drive CLI operations, RKE004/SK004 escrow checks, and Lumo API chat.",
+  "topic": "proton-dev"
+}

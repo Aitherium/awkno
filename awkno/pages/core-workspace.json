@@ -1,0 +1,12 @@
+{
+  "adopt": "adk pack validate ./awpack/packs/core-workspace\nadk pack dev ./awpack/packs/core-workspace\nadk pack build ./awpack/packs/core-workspace -o /tmp/core-workspace-dist\nadk pack install /tmp/core-workspace-dist/core-workspace-0.1.0.tar.gz\nadk pack enable core-workspace",
+  "category": "pack",
+  "description": "Kind: pack\n\nWhat it does\nUnified first-party Core-8 Workspace tool pack for awdk, awsh, awcopilot, and MCP agents over OS/Desk (awdesk), Browser (Obscura), Docs (AitherOne), Files & Sync (AitherStrata + AitherDrive), Calendar/Time, Mail (AitherMail), Messenger (AitherRoom), Native AI & Company Brain/Ontology (AitherNexus + awbrain + awm), and Virtual Phone Twin, with fail-closed Decision Card write gates.\n\nRuntime\nawdk>=4.2.0\n\nTools\n  core_status\n  core_search\n  core_browser_status\n  core_docs_list\n  core_docs_read\n  core_docs_save\n  core_files_list\n  core_files_sync_status\n  core_files_sync_now\n  core_files_delete\n  core_calendar_list\n  core_calendar_add_event\n  core_mail_status\n  core_mail_inbox\n  core_mail_search\n  core_mail_draft\n  core_mail_send\n  core_room_messages\n  core_room_post\n  core_brain_search\n  core_brain_ingest\n  core_brain_ontology\n  core_phone_status\n  core_phone_apps\n  core_phone_open_app",
+  "see_also": [
+    "awdk",
+    "awpack"
+  ],
+  "status": "published",
+  "synopsis": "Unified first-party Core-8 Workspace tool pack for awdk, awsh, awcopilot, and MCP agents over OS/Desk (awdesk), Browser (Obscura), Docs (AitherOne), Files & Sync (AitherStrata + AitherDrive), Calendar/Time, Mail (AitherMail), Messenger (AitherRoom), Native AI & Company Brain/Ontology (AitherNexus + awbrain + awm), and Virtual Phone Twin, with fail-closed Decision Card write gates.",
+  "topic": "core-workspace"
+}

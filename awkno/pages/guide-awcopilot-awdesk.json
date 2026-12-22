@@ -1,0 +1,15 @@
+{
+  "adopt": "Start in Chrome/Edge/Brave at https://app.aitherium.com, pair local :8362 with `adk harness up`, and graduate to awdesk for native Decision Cards and dual-profile AitherBrowser + awbrowse.",
+  "category": "guide",
+  "description": "Kind: guide\n\nSummary\nRung 1: awcopilot in any web browser (zero install, Aither Search + remote fleet). Rung 2: Pair local machine (`adk harness up && adk login`) for local awsh, awfind, and NodeLink. Rung 3: awdesk / awnix combining AitherBrowser (human profile) + awbrowse (isolated agent sandbox) + OS-level Decision Cards + supervised daemons.\n\nDocs\nhttps://developer.aitherium.com/developers/awcopilot-to-awdesk",
+  "see_also": [
+    "awfind",
+    "awindex",
+    "awbrowse",
+    "awharness",
+    "guide-editions"
+  ],
+  "status": "public",
+  "synopsis": "3-rung browser-first graduation: awcopilot in your browser -> paired awdk/awsh + awfind/Aither Search -> awdesk (AitherBrowser + awbrowse) -> awnix",
+  "topic": "guide-awcopilot-awdesk"
+}

@@ -1,0 +1,12 @@
+{
+  "adopt": "# Validate, build, install, and enable the model-forge tool pack locally:\nadk pack validate awpack/packs/model-forge\nadk pack build awpack/packs/model-forge\nadk pack install awpack/packs/model-forge/dist/model-forge-1.0.0.tar.gz\nadk pack enable model-forge",
+  "category": "pack",
+  "description": "Kind: pack\n\nWhat it does\nFirst-party AitherOS Model Forge tool pack: discover and license-gate Hugging Face models, run zero-download header/GGUF X-Ray, launch PTQ1_0 / MixedV3-Hadamard / audio-graft / LoRA builds, monitor forge jobs, and deploy or unload managed awzeal endpoints via AitherModelForge (:8242).\n\nRuntime\nawdk>=3.8.0\n\nTools\n  forge_discover\n  forge_xray\n  forge_build\n  forge_job_status\n  forge_deploy\n  forge_undeploy\n  forge_list_deployments",
+  "see_also": [
+    "awdk",
+    "awpack"
+  ],
+  "status": "published",
+  "synopsis": "First-party AitherOS Model Forge tool pack: discover and license-gate Hugging Face models, run zero-download header/GGUF X-Ray, launch PTQ1_0 / MixedV3-Hadamard / audio-graft / LoRA builds, monitor forge jobs, and deploy or unload managed awzeal endpoints via AitherModelForge (:8242).",
+  "topic": "model-forge"
+}

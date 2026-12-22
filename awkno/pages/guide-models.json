@@ -1,0 +1,14 @@
+{
+  "adopt": "Match your hardware tier first: AitherBits-4B-v3-Omni (edge/2GB), AitherZeal-35B (12-32GB GPU), AitherGale-95B/422B (32-128GB), or AitherApex-552B (cluster/2-node).",
+  "category": "guide",
+  "description": "Kind: guide\n\nSummary\n4-tier open-weight Aither Sovereign Model Family (huggingface.co/Aitherium, awzeal-core) plus Bonsai 2.5/2:\n- 4B Edge/Omni: AitherBits-4B-v3-Omni (1.91 GiB, text+vision+native voice, 84.38 tok/s B=1 on RTX 5070 Laptop) & AitherBits-4B-v2-PTQ1_0 (WebGPU/WASM)\n- 35B Workstation: AitherZeal-35B-Orchestrator-v2 / v2.1-PTQ1_0-MoTE (8.81 GiB GPU, coding+tools+vision+1M ctx+AudioProj)\n- 95B/422B Mistral 5 (2026 - Mistral): AitherGale-95B (25.60 GB PTQ1_0 / 30.98 GB MixedV3) & AitherGale-422B (108.56 GB PTQ1_0 / 133.10 GB MixedV3)\n- 552B Frontier: AitherApex-552B-1214-MixedV3-Hadamard (249.43 GB, 0.0884 KLD) & Full384 (18.37 tok/s 2-node)\n- Bonsai 2.5 27B / Bonsai 2 ladder (Apache-2.0, requires prism-llama.cpp >= prism-b12128)\n\nQuick start\n  adk models list\n  adk bonsai-local\n\nDocs\nhttps://developer.aitherium.com/developers/models-and-inference",
+  "see_also": [
+    "awdk",
+    "awmodel",
+    "awrouter",
+    "guide-editions"
+  ],
+  "status": "public",
+  "synopsis": "Recommended Aither Sovereign Model Family (AitherBits 4B, AitherZeal 35B, AitherGale 95B/422B, AitherApex 552B), Audio Projectors, and Bonsai 2.5/2 ladder",
+  "topic": "guide-models"
+}
