@@ -1,0 +1,12 @@
+{
+  "adopt": "adk pack validate --first-party ./awpack/packs/aither-brain-mcp\nadk pack build ./awpack/packs/aither-brain-mcp -o ./dist\nadk pack install ./dist/aither-brain-mcp-0.1.0.tar.gz\nadk pack enable aither-brain-mcp",
+  "category": "pack",
+  "description": "Kind: pack\n\nWhat it does\nLocal-first standalone RAG/knowledge pack (SQLite FTS5) with incremental indexing, secret-file exclusion, ranked search, and openaw.org sync planning.\n\nRuntime\nawdk>=3.8.0\n\nTools\n  brain_index_dir\n  brain_search\n  brain_status\n  brain_openaw_sync_plan",
+  "see_also": [
+    "awdk",
+    "awpack"
+  ],
+  "status": "preview",
+  "synopsis": "Local-first standalone RAG/knowledge pack (SQLite FTS5) with incremental indexing, secret-file exclusion, ranked search, and openaw.org sync planning.",
+  "topic": "aither-brain-mcp"
+}

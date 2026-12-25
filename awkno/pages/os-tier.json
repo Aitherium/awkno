@@ -1,0 +1,18 @@
+{
+  "adopt": null,
+  "category": "stack",
+  "description": "Declarative 4-tier sovereign operating system posture ladder spanning HomeOS (Tier 1 edge privacy barrier), AitherOS (Tier 2 workstation), UpriseOS (Tier 3 enterprise server), and Fairies (Tier 4 autonomous HPC cluster): persistent os.tier configuration in awsettings, deterministic local execution versus upward AitherMesh escalation via AitherMicroScheduler, B2 cloud-spend gating via awdecide, Ed25519 awseal verification of sealed LoRA cartridges, native adk tier CLI, and immutable host convergence across awnix fleets.\n\nIncludes: aitheros, awnix, awsettings, awrouter, awseal, awnet, awdk, awdecide",
+  "see_also": [
+    "aitheros",
+    "awnix",
+    "awsettings",
+    "awrouter",
+    "awseal",
+    "awnet",
+    "awdk",
+    "awdecide"
+  ],
+  "status": "ready",
+  "synopsis": "Four-Tier Sovereign OS Posture & Mesh Escalation",
+  "topic": "os-tier"
+}

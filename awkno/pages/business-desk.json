@@ -1,0 +1,12 @@
+{
+  "adopt": "adk pack install ./awpack/packs/business-desk\nadk pack enable business-desk\nadk business init --name \"My Business\" --privacy sovereign",
+  "category": "pack",
+  "description": "Kind: pack\n\nWhat it does\nNon-technical Aither Business Desk meta-pack unifying AitherOne Office Suite, the 5 local-first SMB Field Kit packs, hardware-adaptive AitherCore / AitherZeal local models ($0), aitherium .WORKFORCE Managed Agent Twins on platform of choice, one-click Claude/Anthropic migration, and openaw.org + Aitherium workspaces.\n\nRuntime\nawdk>=3.8.0\n\nTools\n  business_desk_status\n  business_desk_configure\n  business_desk_select_model\n  business_desk_plan_twin\n  business_desk_migrate_claude\n  business_desk_workspaces",
+  "see_also": [
+    "awdk",
+    "awpack"
+  ],
+  "status": "preview",
+  "synopsis": "Non-technical Aither Business Desk meta-pack unifying AitherOne Office Suite, the 5 local-first SMB Field Kit packs, hardware-adaptive AitherCore / AitherZeal local models ($0), aitherium .WORKFORCE Managed Agent Twins on platform of choice, one-click Claude/Anthropic migration, and openaw.org + Aitherium workspaces.",
+  "topic": "business-desk"
+}

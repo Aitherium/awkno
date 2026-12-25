@@ -1,12 +1,18 @@
 {
-  "adopt": "# Validate, build, install, and enable the model-forge tool pack locally:\nadk pack validate awpack/packs/model-forge\nadk pack build awpack/packs/model-forge\nadk pack install awpack/packs/model-forge/dist/model-forge-1.0.0.tar.gz\nadk pack enable model-forge",
-  "category": "pack",
-  "description": "Kind: pack\n\nWhat it does\nFirst-party AitherOS Model Forge tool pack: discover and license-gate Hugging Face models, run zero-download header/GGUF X-Ray, launch PTQ1_0 / MixedV3-Hadamard / audio-graft / LoRA builds, monitor forge jobs, and deploy or unload managed awzeal endpoints via AitherModelForge (:8242).\n\nRuntime\nawdk>=3.8.0\n\nTools\n  forge_discover\n  forge_xray\n  forge_build\n  forge_job_status\n  forge_deploy\n  forge_undeploy\n  forge_list_deployments",
+  "adopt": null,
+  "category": "stack",
+  "description": "End-to-end sovereign model customization, Company Brain compilation, and zero-restart LoRA deployment: zero-download GGUF X-Ray, Hadamard PTQ2 and PTQ1_0 quantization, Company Brain harvesting across AitherStrata, LyraWiki pinned claims, NVIDIA Auto-Ontology MCP, and AitherNexus with four fail-closed data gates, full-backbone GPU LoRA training, Ed25519 signing via awseal, dynamic zero-restart LoRA hot-loading on awzeal-d, tenant-isolated routing through AitherMicroScheduler, AitherMesh replication, deterministic nightly refresh via awrise, the 10-tool model-forge MCP pack, and native adk forge / adk brain / awzeal lora CLIs.\n\nIncludes: awdk, awpack, awseal, awsettings, awrise, awrouter, awnet, aitheros",
   "see_also": [
     "awdk",
-    "awpack"
+    "awpack",
+    "awseal",
+    "awsettings",
+    "awrise",
+    "awrouter",
+    "awnet",
+    "aitheros"
   ],
-  "status": "published",
-  "synopsis": "First-party AitherOS Model Forge tool pack: discover and license-gate Hugging Face models, run zero-download header/GGUF X-Ray, launch PTQ1_0 / MixedV3-Hadamard / audio-graft / LoRA builds, monitor forge jobs, and deploy or unload managed awzeal endpoints via AitherModelForge (:8242).",
+  "status": "ready",
+  "synopsis": "Sovereign Model Forge & Company Brain Studio",
   "topic": "model-forge"
 }

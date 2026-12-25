@@ -1,0 +1,12 @@
+{
+  "adopt": "adk pack validate ./awpack/packs/iris-studio\nadk pack build ./awpack/packs/iris-studio -o ./dist\nadk pack install ./dist/iris-studio-0.1.0.tar.gz\nadk pack enable iris-studio",
+  "category": "pack",
+  "description": "Kind: pack\n\nWhat it does\nCreator tool pack for Iris x Eusyra Studio Art, Music, Music Video jobs, and iris.a30.run/mcp + pair.aitherium.com agent pairing.\n\nRuntime\nawdk>=3.8.0\n\nTools\n  iris_studio_engines\n  iris_studio_generate_art\n  iris_studio_generate_music\n  iris_studio_generate_music_video\n  iris_studio_job_status\n  iris_studio_list_jobs\n  iris_studio_mcp_config",
+  "see_also": [
+    "awdk",
+    "awpack"
+  ],
+  "status": "preview",
+  "synopsis": "Creator tool pack for Iris x Eusyra Studio Art, Music, Music Video jobs, and iris.a30.run/mcp + pair.aitherium.com agent pairing.",
+  "topic": "iris-studio"
+}

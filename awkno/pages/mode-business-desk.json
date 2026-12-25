@@ -1,0 +1,12 @@
+{
+  "adopt": "adk pack validate ./awpack/packs/mode-business-desk\nadk pack build ./awpack/packs/mode-business-desk -o ./dist\nadk pack install ./dist/mode-business-desk-0.1.0.tar.gz\nadk pack enable mode-business-desk",
+  "category": "pack",
+  "description": "Kind: pack\n\nWhat it does\nBusiness Desk operating mode meta-bundle: CRM, mail/calendar Decision Cards, SMB Field Kit ops, AitherOne docs, and local zero-egress brain.\n\nRuntime\nawdk>=3.8.0\n\nNeeds\nopenaw, smb-ops-desk, smb-lead-response, smb-order-intake, smb-invoicing, smb-customer-followup, salescompel, zeroauthy, aither-mail-calendar, aither-brain-mcp, secure-mcp\n\nTools\n  business_desk_status\n  business_desk_morning_brief\n  business_desk_workflow_plan",
+  "see_also": [
+    "awdk",
+    "awpack"
+  ],
+  "status": "preview",
+  "synopsis": "Business Desk operating mode meta-bundle: CRM, mail/calendar Decision Cards, SMB Field Kit ops, AitherOne docs, and local zero-egress brain.",
+  "topic": "mode-business-desk"
+}

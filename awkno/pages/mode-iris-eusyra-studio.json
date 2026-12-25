@@ -1,0 +1,12 @@
+{
+  "adopt": "adk pack validate ./awpack/packs/mode-iris-eusyra-studio\nadk pack build ./awpack/packs/mode-iris-eusyra-studio -o ./dist\nadk pack install ./dist/mode-iris-eusyra-studio-0.1.0.tar.gz\nadk pack enable mode-iris-eusyra-studio",
+  "category": "pack",
+  "description": "Kind: pack\n\nWhat it does\nIris x Eusyra Studio operating mode meta-bundle for art, music, music videos, DJ harmonic transitions, and 3D VRM/DarkMatter stage choreography.\n\nRuntime\nawdk>=3.8.0\n\nNeeds\niris-studio, persona, aither-brain-mcp, secure-mcp\n\nTools\n  studio_mode_status\n  studio_storyboard_plan\n  studio_dj_choreo_cue",
+  "see_also": [
+    "awdk",
+    "awpack"
+  ],
+  "status": "preview",
+  "synopsis": "Iris x Eusyra Studio operating mode meta-bundle for art, music, music videos, DJ harmonic transitions, and 3D VRM/DarkMatter stage choreography.",
+  "topic": "mode-iris-eusyra-studio"
+}

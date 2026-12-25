@@ -1,0 +1,12 @@
+{
+  "adopt": "pip install aither-adk openaw-copilot\nadk pack validate ./awpack/packs/opencopilot-dev\nadk pack build ./awpack/packs/opencopilot-dev -o ./dist\nadk pack install ./dist/opencopilot-dev-0.1.0.tar.gz\nadk pack enable opencopilot-dev",
+  "category": "pack",
+  "description": "Kind: pack\n\nWhat it does\nOpenCopilot Dev Env Pack (opencopilot.dev): doctor checks, Fusion/BYOK presets (byok-starter, sovereign, balanced, max), BYOK key presence audit, and .mcp.json generation.\n\nRuntime\nawdk>=3.8.0\n\nTools\n  opencopilot_doctor\n  opencopilot_preset_show\n  opencopilot_mcp_config\n  opencopilot_byok_check",
+  "see_also": [
+    "awdk",
+    "awpack"
+  ],
+  "status": "preview",
+  "synopsis": "OpenCopilot Dev Env Pack (opencopilot.dev): doctor checks, Fusion/BYOK presets (byok-starter, sovereign, balanced, max), BYOK key presence audit, and .mcp.json generation.",
+  "topic": "opencopilot-dev"
+}

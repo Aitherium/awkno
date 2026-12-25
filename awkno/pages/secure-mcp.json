@@ -1,0 +1,12 @@
+{
+  "adopt": "adk pack validate ./awpack/packs/secure-mcp\nadk pack build ./awpack/packs/secure-mcp -o ./dist\nadk pack install ./dist/secure-mcp-0.1.0.tar.gz\nadk pack enable secure-mcp",
+  "category": "pack",
+  "description": "Kind: pack\n\nWhat it does\nDeploy, verify, and connect a fail-closed self-hosted MCP server using awnode, awseal, awwall, awtunnel, and RFC 8628 OIDC bearer tokens.\n\nRuntime\nawdk>=3.8.0\n\nTools\n  secure_mcp_plan\n  secure_mcp_allowlist_check\n  secure_mcp_seal_verify\n  secure_mcp_client_config",
+  "see_also": [
+    "awdk",
+    "awpack"
+  ],
+  "status": "preview",
+  "synopsis": "Deploy, verify, and connect a fail-closed self-hosted MCP server using awnode, awseal, awwall, awtunnel, and RFC 8628 OIDC bearer tokens.",
+  "topic": "secure-mcp"
+}

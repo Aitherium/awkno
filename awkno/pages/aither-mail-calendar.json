@@ -1,0 +1,12 @@
+{
+  "adopt": "adk pack validate --first-party ./awpack/packs/aither-mail-calendar\nadk pack build ./awpack/packs/aither-mail-calendar -o ./dist\nadk pack install ./dist/aither-mail-calendar-0.1.0.tar.gz\nadk pack enable aither-mail-calendar",
+  "category": "pack",
+  "description": "Kind: pack\n\nWhat it does\nMail and calendar agent tools with fail-closed Decision Card confirmation gates on outbound email sends and 0600 local draft/receipt storage.\n\nRuntime\nawdk>=3.8.0\n\nTools\n  mail_calendar_status\n  mail_draft_reply\n  mail_send_confirmed\n  calendar_propose_slots",
+  "see_also": [
+    "awdk",
+    "awpack"
+  ],
+  "status": "preview",
+  "synopsis": "Mail and calendar agent tools with fail-closed Decision Card confirmation gates on outbound email sends and 0600 local draft/receipt storage.",
+  "topic": "aither-mail-calendar"
+}
